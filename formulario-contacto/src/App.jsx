@@ -13,7 +13,6 @@ function FormularioContacto() {
   const handleChange = (e) => {
     const { name, value } = e.target;
 
-    // Elimina espacios al inicio, pero deja los del medio (ej: "Fernando Dubon")
     setFormData({
       ...formData,
       [name]: value.trimStart(),
@@ -48,8 +47,7 @@ function FormularioContacto() {
     } else {
       setErrors({});
       setSuccess(true);
-
-      // Aquí podrías mandar el formulario a un backend
+      
       console.log("Datos enviados:", formData);
 
       setFormData({ nombre: "", email: "", mensaje: "" });
